@@ -1,22 +1,15 @@
-function formatPrice(price) {
-     return price + "€";
-}
-console.log(formatPrice(20));
-function getTotal(price , quantity = 1) {
-     return price = quantity;
-};
-console.log(getTotal(15, 3));
-console.log(getTotal(15));
-function isFreeShipping(total) {
-    return total >= 50;
-}
-function getShippingCost(total) {
-    if (isFreeShipping(total)) {
-        return 0;
-    } else {
-        return 5;
-    }
-}
-let total = 45;
-let shipping = getShippingCost(total);
-console.log(`Total : ${formatPrice(total)} . Livraison : ${formatPrice(shipping)}`);
+const title = document.querySelector(".title");
+title.style.color = "steelblue";
+title.style.textAlign = "center";
+console.log(title);
+title.textContent = "Profil de momar"
+const avatar = document.querySelector(".avatar");
+console.log(avatar);
+avatar.src = "https://placecats.com/201/200";
+avatar.alt = "Doom un chat roux";
+const bio = document.querySelector(".bio");
+bio.textContent = "Mon chat est le plus mignon"
+const skills = document.querySelectorAll(".skills li");
+skills.forEach((skill) => {
+ skill.classList.add( "highlight"); 
+})
